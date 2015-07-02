@@ -21,16 +21,21 @@ Feature-centric, in the style of "caniuse.com"
 
 ## Homepage
 List of features, organized by top-level category.
+
 Notably absent: scoring
 
 ## Reading systems page
 List of reading systems
+
 Scores per-category
+
 Notably absent: total score
 
 ## Individual reading system page
 Results for a single reading system
+
 Organized by category, feature, test
+
 Scoring at each level:
 * Total score for all tests
 * Category score for tests in that category
