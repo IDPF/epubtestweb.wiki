@@ -1,8 +1,9 @@
 Feature-centric, in the style of "caniuse.com"
 
 #Terms
-"Feature": a rather fine-grained concept which contains one or more tests
-"Top-level category": Contains many features. There aren't too many top-level categories.
+* **Feature**: a rather fine-grained concept which contains one or more tests
+* **Top-level category**: Contains many features. There aren't too many top-level categories.
+* **Test**: An action for a reading system user to perform that tests one thing and can be answered yes or no.
 
 # Top-level categories
 * Content Documents
