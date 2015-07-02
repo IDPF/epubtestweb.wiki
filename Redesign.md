@@ -45,7 +45,7 @@ Scoring at each level:
 ## Feature support page
 Built into the URL - something like epubtest.org/feature/fxl/orientation
 
-Show all reading systems' score for this feature. The score will be given as none, partial, full, and expressed as passed/total (e.g. 5/7)
+Show all reading systems' scores for this feature. The score will be given as none, partial, full, and expressed as passed/total (e.g. 5/7)
 
 
 # Internals
