@@ -49,7 +49,7 @@ Show all reading systems' scores for this feature. The score will be given as no
 
 
 # Internals
-* Markup the books to assign feature "tags" to tests. We can't use TOC organization for feature groups because some feature groups span multiple books.
+* Use external file to group tests into features. Not putting this info in the EPUBs themselves because it is only of concern to the website.
 * Don't worry about database migration because we can just export and import the data instead of painstakingly dragging the database along.
 
 
