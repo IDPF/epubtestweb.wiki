@@ -48,6 +48,9 @@ Rules:
  * Similar to current
 * About page
  * Move current 'index' page to about
+* Evaluation form fill
+ * Present as category=>book=>test
+ * keep the tests in-order
 
 # Scoring
 
